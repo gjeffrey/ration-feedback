@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in Ration is wrong or not working.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Leave out Wi-Fi names, dish IDs and anything else you would not want everyone to read.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Ration version
+      description: Settings, General shows it, for example 0.1.0 (20261216200817).
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "27.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Connection
+      options:
+        - Starlink
+        - Phone hotspot
+        - Other limited connection
+        - Ordinary broadband
+    validations:
+      required: true
+  - type: input
+    id: dish
+    attributes:
+      label: Dish and plan, if Starlink
+      placeholder: Mini on Roam
+  - type: dropdown
+    id: limits
+    attributes:
+      label: Were limits on?
+      options:
+        - "Yes"
+        - "No"
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: Other network software
+      description: A VPN, firewall or another traffic tool running at the same time, if any.

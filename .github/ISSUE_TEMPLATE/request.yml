@@ -1,0 +1,20 @@
+name: Request
+description: Something you would like Ration to do, or do differently.
+labels: ["request"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The situation you are in matters more than the feature. What is in your way today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+  - type: input
+    id: network
+    attributes:
+      label: Your connection
+      placeholder: Starlink Mini on Roam, 100 GB a month

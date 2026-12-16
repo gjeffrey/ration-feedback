@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/gjeffrey/ration-feedback/security/advisories/new
+    about: Report it privately instead of opening a public issue.
+  - name: Ration's website
+    url: https://gabrieljeffrey.com/ration/
+    about: Download the newest build.
